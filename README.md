@@ -1,7 +1,6 @@
 # ActivityTrack
 
-Mobile Computing project
-
+Mobile Computing project, CY Cergy Paris University
 
 ## Author
 
@@ -16,7 +15,26 @@ ActivityTrack is an Android application that lets users monitor their physical a
 
 This project corresponds to the subject *"An activity tracking app"* from the course project proposals.
 
-**Screenshots:** [add 3 or 4 screenshots here: main screen, history, statistics, settings]
+**Screenshots:**
+
+## Main page
+
+ ![Main page](screenshot/accueil.png)
+
+
+ ## History
+
+ ![History](screenshot/historique.png)
+
+
+ ## Stats
+
+ ![Stats](screenshot/stat.png)
+
+
+ ## Settings
+
+ ![Settings](screenshot/settings.png)
 
 ## 2. Features
 
