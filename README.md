@@ -13,7 +13,7 @@ Github Link : https://github.com/Xatoo/mobilecomputing
 
 ## 1. Description
 
-ActivityTrack is an Android application that lets users monitor their physical activities (walking and running). It uses the smartphone sensors and GPS to track the **number of steps**, the **distance** and the **duration** of an activity. The tracking runs in a **foreground background service**, so it continues when the screen is locked or when the app is not visible. The app stores every activity locally and provides an **activity history** and **statistics** (totals, averages, distance per day over the last 7 days, daily step goal).
+ActivityTrack is an Android application that lets users monitor their physical activities (walking, running and cycling). It uses the smartphone sensors and GPS to track the **number of steps**, the **distance** and the **duration** of an activity. The tracking runs in a **foreground background service**, so it continues when the screen is locked or when the app is not visible. The app stores every activity locally and provides an **activity history** and **statistics** (totals, averages, distance per day over the last 7 days, daily step goal).
 
 This project corresponds to the subject *"An activity tracking app"* from the course project proposals.
 
