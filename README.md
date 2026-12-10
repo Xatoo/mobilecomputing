@@ -135,7 +135,7 @@ app/src/main/res/layout/
 
 ## 11. How to build and run
 
-1. Open the project with Android Studio and let Gradle sync.
+1. Open the project with Android Studio.
 2. Minimum SDK: API 29. Language: Java.
 3. Run on an emulator or on a real device and accept the permissions when pressing Start.
 
