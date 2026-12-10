@@ -1,6 +1,7 @@
 # ActivityTrack
 
-Mobile Computing project, CY Cergy Paris University
+Mobile Computing project
+
 
 ## Author
 
