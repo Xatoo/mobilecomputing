@@ -23,11 +23,6 @@ ActivityTrack is an Android application that lets users monitor their physical a
  ![Main page](screenshot/accueil.png)
 
 
- ## History
-
- ![History](screenshot/historique.png)
-
-
  ## Stats
 
  ![Stats](screenshot/stat.png)
