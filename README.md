@@ -1,7 +1,9 @@
 # ActivityTrack
 
-Mobile Computing project, CY Cergy Paris University
+Mobile Computing project
+
 Github Link : https://github.com/Xatoo/mobilecomputing
+
 ## Author
 
 | Name | E-mail |
