@@ -84,7 +84,6 @@ ActivityTrack is an Android application that lets users monitor their physical a
 
 - The tracking itself lives in the service, **independent of the activities**: it survives screen lock, the app going to the background and the activity being recreated (e.g. rotation).
 - `MainActivity` registers its `BroadcastReceiver` in `onStart` and unregisters it in `onStop`. In `onResume` it resynchronizes the Start/Stop button with the service state, and the next broadcast refreshes the displayed values.
-- `HistoryActivity` reloads its data in `onResume`.
 - The service releases the sensor and the location updates when the tracking finishes and in `onDestroy`.
 
 ## 9. Data storage
